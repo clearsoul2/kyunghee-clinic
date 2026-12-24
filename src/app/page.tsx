@@ -49,6 +49,11 @@ export default function Home() {
               <div className="mt-[33px] flex flex-wrap gap-2.5">
                 <a className={`${button} border-[#d9b56f] bg-[#d9b56f] text-[#111312]`} href={bookingUrl} {...external}>{isEnglish ? "Book on Naver" : "네이버 예약하기"} <ArrowUpRight size={16} aria-hidden="true" /></a>
                 <a className={`${button} border-white/35 text-white`} href="tel:0220660312">{isEnglish ? "Call the Clinic" : "전화 문의하기"} <Phone size={15} aria-hidden="true" /></a>
+                <a className={`${button} border-white/35 text-white`} href={reviewsUrl} {...external}>
+                  <Star size={15} className="text-[#d9b56f]" aria-hidden="true" />
+                  {isEnglish ? "Read Reviews" : "네이버 리뷰 보기"}
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </a>
               </div>
               <div className="mt-9 flex items-center gap-3 border-t border-white/10 pt-4">
                 <span className="text-[10px] font-bold tracking-[0.16em] text-[#d9b56f]">CLINIC DIRECTOR</span>
@@ -184,17 +189,6 @@ export default function Home() {
                   {...external}
                 >
                   {isEnglish ? "View on Naver Map" : "네이버 지도에서 위치 확인"}
-                  <ArrowUpRight size={16} aria-hidden="true" />
-                </a>
-                <a
-                  className="mt-3 inline-flex min-h-12 w-full items-center justify-between border border-white/25 px-4 text-sm font-bold text-white no-underline transition-colors hover:border-[#d9b56f] hover:bg-white/5"
-                  href={reviewsUrl}
-                  {...external}
-                >
-                  <span className="inline-flex items-center gap-2">
-                    <Star size={15} className="text-[#d9b56f]" aria-hidden="true" />
-                    {isEnglish ? "Read Visitor Reviews on Naver" : "네이버 방문자 리뷰 보기"}
-                  </span>
                   <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
               </article>
