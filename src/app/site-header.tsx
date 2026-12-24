@@ -18,14 +18,14 @@ function LanguageSelector({
 }) {
   return (
     <div
-      className="inline-flex items-center gap-0.5 rounded-full border border-white/15 bg-black/20 p-1"
+      className="inline-flex items-center gap-0.5 rounded-full border border-[#e4dacb] bg-[#f7f3eb] p-1"
       role="group"
       aria-label={language === "ko" ? "언어 선택" : "Choose language"}
     >
       <button
         type="button"
-        className={`rounded-full px-2.5 py-1 text-[10px] font-semibold tracking-[0.08em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9b56f] ${
-          language === "ko" ? "bg-[#d9b56f] text-[#172f28] shadow-sm" : "text-white/65 hover:text-white"
+        className={`rounded-full px-2.5 py-1 text-[10px] font-semibold tracking-[0.08em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9f783f] ${
+          language === "ko" ? "bg-[#c49a52] text-[#382e26] shadow-sm" : "text-[#76695b] hover:text-[#382e26]"
         }`}
         aria-label={language === "ko" ? "한국어" : "Korean"}
         aria-pressed={language === "ko"}
@@ -35,8 +35,8 @@ function LanguageSelector({
       </button>
       <button
         type="button"
-        className={`rounded-full px-2.5 py-1 text-[10px] font-semibold tracking-[0.08em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9b56f] ${
-          language === "en" ? "bg-[#d9b56f] text-[#172f28] shadow-sm" : "text-white/65 hover:text-white"
+        className={`rounded-full px-2.5 py-1 text-[10px] font-semibold tracking-[0.08em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9f783f] ${
+          language === "en" ? "bg-[#c49a52] text-[#382e26] shadow-sm" : "text-[#76695b] hover:text-[#382e26]"
         }`}
         aria-label={language === "ko" ? "영어" : "English"}
         aria-pressed={language === "en"}
@@ -71,15 +71,15 @@ export default function SiteHeader({
   return (
     <>
       <header
-        className={`sticky top-0 z-50 text-white transition-colors duration-300 ${
+        className={`sticky top-0 z-50 text-[#382e26] transition-colors duration-300 ${
           isScrolled
-            ? "border-b border-white/10 bg-[#111312]/95 shadow-[0_4px_20px_#0000001a] backdrop-blur"
-            : "border-b border-transparent bg-[#0e0d12]"
+            ? "border-b border-[#e8dfd2] bg-white/95 shadow-[0_4px_20px_#382e2610] backdrop-blur"
+            : "border-b border-[#eee8df] bg-white"
         }`}
       >
         <nav className={`${container} flex min-h-[72px] items-center justify-between gap-2 min-[701px]:min-h-[88px] min-[701px]:gap-4`} aria-label={language === "ko" ? "주 메뉴" : "Main menu"}>
           <a className="shrink-0 no-underline" href="#top" aria-label={language === "ko" ? "경희바른한의원 홈" : "Kyunghee Bareun Clinic home"} onClick={() => setIsMenuOpen(false)}>
-            <Image src="/images/logo-horizontal.png" alt={language === "ko" ? "경희바른한의원" : "Kyunghee Bareun Korean Medicine Clinic"} width={300} height={75} priority unoptimized className="h-[32px] w-auto object-contain min-[400px]:h-[36px] min-[701px]:h-[60px]" />
+            <Image src="/images/clinic-logo.png" alt={language === "ko" ? "경희바른한의원" : "Kyunghee Bareun Korean Medicine Clinic"} width={1966} height={444} priority unoptimized className="h-[30px] w-auto object-contain min-[400px]:h-[34px] min-[701px]:h-[54px]" />
           </a>
           <div className="flex items-center gap-1.5 text-[11px] font-bold min-[701px]:gap-2 min-[1050px]:gap-3 min-[1280px]:gap-[26px] min-[1050px]:text-sm">
             <div className="hidden items-center gap-[26px] min-[1050px]:flex">
@@ -91,11 +91,11 @@ export default function SiteHeader({
             <div className="hidden min-[1050px]:block">
               <LanguageSelector language={language} onLanguageChange={onLanguageChange} />
             </div>
-            <a className="whitespace-nowrap rounded-full bg-[#c89b52] px-2.5 py-[7px] text-[10px] text-[#172f28] no-underline transition-colors hover:bg-[#d9b56f] min-[701px]:px-4 min-[701px]:py-[10px] min-[701px]:text-[11px] min-[1050px]:text-sm" href={bookingUrl} {...external}>{language === "ko" ? "예약하기" : "Book a Visit"}</a>
-            <a className="hidden whitespace-nowrap rounded-full border border-white/40 px-3 py-[8px] no-underline min-[701px]:inline-flex min-[701px]:px-4 min-[701px]:py-[10px] min-[1050px]:text-sm" href="tel:0220660312">{language === "ko" ? "전화 문의" : "Call Us"}</a>
+            <a className="whitespace-nowrap rounded-full bg-[#c49a52] px-2.5 py-[7px] text-[10px] text-[#382e26] no-underline transition-colors hover:bg-[#d5b16b] min-[701px]:px-4 min-[701px]:py-[10px] min-[701px]:text-[11px] min-[1050px]:text-sm" href={bookingUrl} {...external}>{language === "ko" ? "예약하기" : "Book a Visit"}</a>
+            <a className="hidden whitespace-nowrap rounded-full border border-[#bcae93] px-3 py-[8px] text-[#382e26] no-underline transition-colors hover:border-[#c49a52] min-[701px]:inline-flex min-[701px]:px-4 min-[701px]:py-[10px] min-[1050px]:text-sm" href="tel:0220660312">{language === "ko" ? "전화 문의" : "Call Us"}</a>
             <button
               type="button"
-              className="grid size-9 shrink-0 place-items-center border border-white/30 text-white transition-colors hover:border-[#d9b56f] hover:text-[#d9b56f] min-[1050px]:hidden"
+              className="grid size-9 shrink-0 place-items-center border border-[#bcae93] text-[#382e26] transition-colors hover:border-[#c49a52] hover:text-[#96703b] min-[1050px]:hidden"
               aria-label={isMenuOpen ? (language === "ko" ? "메뉴 닫기" : "Close menu") : (language === "ko" ? "메뉴 열기" : "Open menu")}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-site-menu"
@@ -105,9 +105,9 @@ export default function SiteHeader({
             </button>
           </div>
         </nav>
-        <div id="mobile-site-menu" className={`${isMenuOpen ? "block" : "hidden"} border-t border-white/10 bg-[#111312]/98 shadow-[0_12px_24px_#00000026] min-[1050px]:hidden`}>
-          <div className={`${container} flex items-center justify-between border-b border-white/10 py-2.5 min-[1050px]:hidden`}>
-            <span className="text-[10px] font-semibold tracking-[0.08em] text-white/55">{language === "ko" ? "언어" : "LANGUAGE"}</span>
+        <div id="mobile-site-menu" className={`${isMenuOpen ? "block" : "hidden"} border-t border-[#e8dfd2] bg-white shadow-[0_12px_24px_#382e2617] min-[1050px]:hidden`}>
+          <div className={`${container} flex items-center justify-between border-b border-[#e8dfd2] py-2.5 min-[1050px]:hidden`}>
+            <span className="text-[10px] font-semibold tracking-[0.08em] text-[#76695b]">{language === "ko" ? "언어" : "LANGUAGE"}</span>
             <LanguageSelector language={language} onLanguageChange={onLanguageChange} />
           </div>
           <nav className={`${container} grid grid-cols-2 gap-x-5 py-2`} aria-label={language === "ko" ? "모바일 주 메뉴" : "Mobile menu"}>
@@ -119,7 +119,7 @@ export default function SiteHeader({
             ].map(([label, href]) => (
               <a
                 key={href}
-                className="flex min-h-12 items-center border-b border-white/10 text-xs font-semibold text-white/85 no-underline transition-colors hover:text-[#d9b56f]"
+                className="flex min-h-12 items-center border-b border-[#eee8df] text-xs font-semibold text-[#382e26]/85 no-underline transition-colors hover:text-[#96703b]"
                 href={href}
                 onClick={() => setIsMenuOpen(false)}
               >
@@ -130,7 +130,7 @@ export default function SiteHeader({
         </div>
       </header>
       <a
-        className="fixed right-5 bottom-[5.5rem] z-[60] grid size-12 place-items-center rounded-full border border-white/40 bg-[#d9b56f] text-[#172f28] shadow-[0_6px_24px_#00000040] transition-colors hover:bg-[#e5c27f] focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-[#c28839] min-[701px]:right-7 min-[1280px]:bottom-7"
+        className="fixed right-5 bottom-[5.5rem] z-[60] grid size-12 place-items-center rounded-full border border-white/60 bg-[#c49a52] text-[#382e26] shadow-[0_6px_24px_#382e2633] transition-colors hover:bg-[#d5b16b] focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-[#9f783f] min-[701px]:right-7 min-[1280px]:bottom-7"
         href="#top"
         aria-label={language === "ko" ? "맨 위로 이동" : "Back to top"}
         title={language === "ko" ? "맨 위로 이동" : "Back to top"}

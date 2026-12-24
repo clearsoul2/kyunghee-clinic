@@ -60,13 +60,13 @@ const instagramPosts = [
 
 export default function ClinicNews({ language }: { language: Language }) {
   return (
-    <section id="news" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#f7f6f0] py-[76px] min-[701px]:py-[112px]">
+    <section id="news" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#fcfaf6] py-[76px] min-[701px]:py-[112px]">
       <div className="mx-auto w-[calc(100%-36px)] max-w-[520px] min-[701px]:w-[calc(100%-48px)] min-[701px]:max-w-[1120px]">
         <div className="mb-10 flex flex-col gap-5 min-[701px]:mb-14 min-[701px]:flex-row min-[701px]:items-end min-[701px]:justify-between">
           <div className="max-w-2xl">
-            <div className="text-[10px] font-bold tracking-[0.18em] text-[#9b7133]">CLINIC JOURNAL <span className="mx-1 text-[#c89b52]">/</span> NEWS</div>
+            <div className="text-[10px] font-bold tracking-[0.18em] text-[#96703b]">CLINIC JOURNAL <span className="mx-1 text-[#c49a52]">/</span> NEWS</div>
             <h2 className="mt-3 text-[clamp(32px,4vw,46px)] leading-[1.2] font-medium tracking-[-0.065em]">{language === "ko" ? "경희바른한의원 소식" : "Clinic News"}</h2>
-            <p className="mt-3 text-sm leading-6 text-[#65756b]">{language === "ko" ? "건강 정보와 한의원의 새로운 소식을 전해드립니다." : "Health information and the latest news from our clinic."}</p>
+            <p className="mt-3 text-sm leading-6 text-[#786d61]">{language === "ko" ? "건강 정보와 한의원의 새로운 소식을 전해드립니다." : "Health information and the latest news from our clinic."}</p>
           </div>
           <span className="text-[10px] font-bold tracking-[0.14em] text-[#8b7757]">FROM OUR BLOG & INSTAGRAM</span>
         </div>
@@ -74,11 +74,11 @@ export default function ClinicNews({ language }: { language: Language }) {
         <section aria-labelledby="blog-news-heading">
           <div className="mb-5 flex items-center justify-between border-b border-[#d9d4c9] pb-3">
             <div className="flex items-center gap-2.5">
-              <BookOpen size={18} className="text-[#9b7133]" aria-hidden="true" />
+              <BookOpen size={18} className="text-[#96703b]" aria-hidden="true" />
               <h3 id="blog-news-heading" className="text-lg font-semibold tracking-[-0.04em]">{language === "ko" ? "네이버 블로그" : "Naver Blog"}</h3>
-              <span className="text-[10px] font-medium tracking-[0.08em] text-[#9b7133]">LATEST ARTICLES</span>
+              <span className="text-[10px] font-medium tracking-[0.08em] text-[#96703b]">LATEST ARTICLES</span>
             </div>
-            <a className="inline-flex items-center gap-1 text-xs font-semibold text-[#53645a] no-underline hover:text-[#9b7133]" href="https://blog.naver.com/verybareun" {...external}>
+            <a className="inline-flex items-center gap-1 text-xs font-semibold text-[#665b4f] no-underline hover:text-[#96703b]" href="https://blog.naver.com/verybareun" {...external}>
               {language === "ko" ? "블로그 더 보기" : "More on the blog"} <ArrowUpRight size={14} aria-hidden="true" />
             </a>
           </div>
@@ -86,23 +86,23 @@ export default function ClinicNews({ language }: { language: Language }) {
             {blogPosts.map((post, index) => (
               <a
                 key={post.url}
-                className="group flex min-h-[360px] flex-col overflow-hidden border border-[#ded9cf] border-t-2 border-t-[#c89b52] bg-white text-[#172f28] no-underline transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-[#c89b52] hover:shadow-[0_16px_38px_#172f2817]"
+                className="group flex min-h-[360px] flex-col overflow-hidden border border-[#ded9cf] border-t-2 border-t-[#c49a52] bg-white text-[#382e26] no-underline transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-[#c49a52] hover:shadow-[0_16px_38px_#382e2617]"
                 href={post.url}
                 {...external}
               >
-                <div className="relative aspect-[1.65/1] overflow-hidden bg-[#e8ede6]">
+                <div className="relative aspect-[1.65/1] overflow-hidden bg-[#f0ece4]">
                   <Image src={post.image} alt={post.imageAlt[language]} fill sizes="(max-width: 700px) 100vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#111312]/50 via-transparent to-transparent" aria-hidden="true" />
-                  <span className="absolute bottom-3 left-4 text-[9px] font-bold tracking-[0.14em] text-white">CLINIC JOURNAL <span className="ml-1 text-[#e4c078]">0{index + 1}</span></span>
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#30261f]/50 via-transparent to-transparent" aria-hidden="true" />
+                  <span className="absolute bottom-3 left-4 text-[9px] font-bold tracking-[0.14em] text-white">CLINIC JOURNAL <span className="ml-1 text-[#d5b16b]">0{index + 1}</span></span>
                 </div>
                 <div className="flex flex-1 flex-col p-5 min-[701px]:p-6">
                   <div className="flex items-center justify-between">
-                    <span className="text-[9px] font-bold tracking-[0.13em] text-[#9b7133]">BLOG ARTICLE</span>
+                    <span className="text-[9px] font-bold tracking-[0.13em] text-[#96703b]">BLOG ARTICLE</span>
                     <time className="text-[10px] tabular-nums text-[#8b8b7f]" dateTime={post.date.replaceAll(".", "-")}>{post.date}</time>
                   </div>
                   <h4 className="mt-4 text-base leading-7 font-semibold tracking-[-0.04em]">{post.title[language]}</h4>
-                  <p className="mt-2 text-xs leading-6 text-[#65756b]">{post.summary[language]}</p>
-                  <span className="mt-auto inline-flex items-center gap-1 pt-5 text-[10px] font-bold tracking-[0.08em] text-[#9b7133]">
+                  <p className="mt-2 text-xs leading-6 text-[#786d61]">{post.summary[language]}</p>
+                  <span className="mt-auto inline-flex items-center gap-1 pt-5 text-[10px] font-bold tracking-[0.08em] text-[#96703b]">
                     READ ARTICLE <ArrowUpRight size={13} aria-hidden="true" />
                   </span>
                 </div>
@@ -114,11 +114,11 @@ export default function ClinicNews({ language }: { language: Language }) {
         <section className="mt-12 min-[701px]:mt-16" aria-labelledby="instagram-news-heading">
           <div className="mb-5 flex items-center justify-between border-b border-[#d9d4c9] pb-3">
             <div className="flex items-center gap-2.5">
-              <Camera size={18} className="text-[#9b7133]" aria-hidden="true" />
+              <Camera size={18} className="text-[#96703b]" aria-hidden="true" />
               <h3 id="instagram-news-heading" className="text-lg font-semibold tracking-[-0.04em]">Instagram</h3>
-              <span className="text-[10px] font-medium tracking-[0.08em] text-[#9b7133]">RECENT POSTS</span>
+              <span className="text-[10px] font-medium tracking-[0.08em] text-[#96703b]">RECENT POSTS</span>
             </div>
-            <a className="inline-flex items-center gap-1 text-xs font-semibold text-[#53645a] no-underline hover:text-[#9b7133]" href="https://www.instagram.com/kyungheebareun_gocheok/" {...external}>
+            <a className="inline-flex items-center gap-1 text-xs font-semibold text-[#665b4f] no-underline hover:text-[#96703b]" href="https://www.instagram.com/kyungheebareun_gocheok/" {...external}>
               {language === "ko" ? "인스타그램 더 보기" : "More on Instagram"} <ArrowUpRight size={14} aria-hidden="true" />
             </a>
           </div>
@@ -126,25 +126,25 @@ export default function ClinicNews({ language }: { language: Language }) {
             {instagramPosts.map((post) => (
               <a
                 key={post.url}
-                className="group flex min-h-[360px] flex-col overflow-hidden border border-[#28473d] bg-[#10251f] text-white no-underline transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_#172f2828]"
+                className="group flex min-h-[360px] flex-col overflow-hidden border border-[#5a4835] bg-[#3d3128] text-white no-underline transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_#382e2628]"
                 href={post.url}
                 {...external}
               >
-                <div className="relative aspect-[1.3/1] overflow-hidden bg-[#172f28]">
+                <div className="relative aspect-[1.3/1] overflow-hidden bg-[#382e26]">
                   <Image src={post.image} alt={post.imageAlt[language]} fill sizes="(max-width: 700px) 100vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a1713]/55 to-transparent" aria-hidden="true" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#211914]/55 to-transparent" aria-hidden="true" />
                   <span className="absolute right-3 bottom-3 inline-flex items-center gap-1.5 text-[9px] font-bold tracking-[0.1em] text-white">
                     <Camera size={13} aria-hidden="true" /> INSTAGRAM
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-5 min-[701px]:p-6">
                   <div className="flex items-center justify-between">
-                    <span className="text-[9px] font-bold tracking-[0.14em] text-[#d9b56f]">@KYUNGHEEBAREUN</span>
+                    <span className="text-[9px] font-bold tracking-[0.14em] text-[#c49a52]">@KYUNGHEEBAREUN</span>
                     <time className="text-[10px] tabular-nums text-white/45" dateTime={post.date.replaceAll(".", "-")}>{post.date}</time>
                   </div>
                   <h4 className="mt-4 text-base leading-7 font-semibold tracking-[-0.04em]">{post.title[language]}</h4>
                   <p className="mt-2 text-xs leading-6 text-white/65">{post.summary[language]}</p>
-                  <span className="mt-auto inline-flex items-center gap-1 border-t border-white/15 pt-4 text-[10px] font-bold tracking-[0.08em] text-[#d9b56f]">
+                  <span className="mt-auto inline-flex items-center gap-1 border-t border-white/15 pt-4 text-[10px] font-bold tracking-[0.08em] text-[#c49a52]">
                     VIEW POST <ArrowUpRight size={13} aria-hidden="true" />
                   </span>
                 </div>

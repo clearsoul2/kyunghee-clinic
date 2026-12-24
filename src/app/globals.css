@@ -5,15 +5,15 @@ html {
 }
 
 body {
-  background: #f7f6f0;
-  color: #172f28;
+  background: #fcfaf6;
+  color: #382e26;
   font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   word-break: keep-all;
   line-height: 1.7;
 }
 
 a:focus-visible {
-  outline: 3px solid #c28839;
+  outline: 3px solid #9f783f;
   outline-offset: 4px;
 }
 

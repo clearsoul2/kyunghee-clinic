@@ -90,25 +90,25 @@ export default function ClinicGallery({ language }: { language: Language }) {
   }
 
   return (
-    <section id="clinic" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#f3f0e7] py-[76px] min-[701px]:py-[112px]">
+    <section id="clinic" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#f5f0e7] py-[76px] min-[701px]:py-[112px]">
       <div className={container}>
         <div className="mb-8 min-[701px]:mb-11 min-[701px]:flex min-[701px]:items-end min-[701px]:justify-between">
           <div className="max-w-xl">
-            <div className="text-[10px] font-bold tracking-[0.18em] text-[#9b7133]">OUR CLINIC <span className="mx-1 text-[#c89b52]">/</span> SPACE TOUR</div>
+            <div className="text-[10px] font-bold tracking-[0.18em] text-[#96703b]">OUR CLINIC <span className="mx-1 text-[#c49a52]">/</span> SPACE TOUR</div>
             <h2 className="mt-3 text-[clamp(32px,4vw,46px)] leading-[1.2] font-medium tracking-[-0.065em]">{language === "ko" ? "한의원 둘러보기" : "Explore Our Clinic"}</h2>
-            <p className="mt-3 text-sm leading-6 text-[#65756b]">
+            <p className="mt-3 text-sm leading-6 text-[#786d61]">
               {language === "ko" ? "편안한 진료를 위한 경희바른한의원의 공간을 사진으로 만나보세요." : "Take a look at the welcoming spaces at Kyunghee Bareun Clinic."}
             </p>
           </div>
           <div className="mt-5 flex items-center gap-3 min-[701px]:mt-0 min-[701px]:pb-1">
-            <span className="h-px w-9 bg-[#c89b52]" aria-hidden="true" />
+            <span className="h-px w-9 bg-[#c49a52]" aria-hidden="true" />
             <span className="text-[10px] font-bold tracking-[0.14em] text-[#8b7757]">GOCHEOK · SEOUL</span>
           </div>
         </div>
 
-        <div className="overflow-hidden border border-[#d9d4c9] bg-[#112a23] text-white shadow-[0_28px_80px_#172f2826]">
+        <div className="overflow-hidden border border-[#d9d4c9] bg-[#3a3028] text-white shadow-[0_28px_80px_#382e2626]">
           <div className="grid min-[900px]:grid-cols-[minmax(0,1.55fr)_minmax(300px,0.75fr)]">
-            <figure className="group relative aspect-[1.15/1] min-h-[300px] overflow-hidden bg-[#172f28] min-[701px]:min-h-[400px] min-[900px]:aspect-auto min-[900px]:min-h-[560px]">
+            <figure className="group relative aspect-[1.15/1] min-h-[300px] overflow-hidden bg-[#382e26] min-[701px]:min-h-[400px] min-[900px]:aspect-auto min-[900px]:min-h-[560px]">
               <Image
                 key={activePhoto.src}
                 src={activePhoto.src}
@@ -118,9 +118,9 @@ export default function ClinicGallery({ language }: { language: Language }) {
                 unoptimized
                 className="gallery-slide-enter absolute inset-0 size-full object-cover transition-transform duration-1000 group-hover:scale-[1.025]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a1713]/85 via-[#111312]/5 to-[#111312]/25" aria-hidden="true" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#211914]/85 via-[#30261f]/5 to-[#30261f]/25" aria-hidden="true" />
               <div className="absolute inset-x-5 top-5 flex items-start justify-between min-[701px]:inset-x-8 min-[701px]:top-8">
-                <span className="border border-white/30 bg-[#0e0d12]/35 px-3 py-1.5 text-[9px] font-bold tracking-[0.16em] text-white backdrop-blur-sm">
+                <span className="border border-white/30 bg-[#302720]/35 px-3 py-1.5 text-[9px] font-bold tracking-[0.16em] text-white backdrop-blur-sm">
                   {activePhoto.label}
                 </span>
                 <span className="text-xs font-medium tabular-nums tracking-[0.12em] text-white/80">
@@ -135,15 +135,15 @@ export default function ClinicGallery({ language }: { language: Language }) {
 
             <div className="flex min-h-[340px] flex-col p-6 min-[701px]:p-8 min-[900px]:p-9">
               <div className="flex items-center justify-between">
-                <span className="text-[10px] font-bold tracking-[0.18em] text-[#d9b56f]">FACILITY GUIDE</span>
-                <span className="text-[10px] font-bold tracking-[0.12em] text-white/50">SPACE <span className="text-[#d9b56f]">08</span></span>
+                <span className="text-[10px] font-bold tracking-[0.18em] text-[#c49a52]">FACILITY GUIDE</span>
+                <span className="text-[10px] font-bold tracking-[0.12em] text-white/50">SPACE <span className="text-[#c49a52]">08</span></span>
               </div>
               <div className="mt-5 h-px bg-white/15">
-                <div className="h-px bg-[#d9b56f] transition-[width] duration-500" style={{ width: `${((activeIndex + 1) / photos.length) * 100}%` }} />
+                <div className="h-px bg-[#c49a52] transition-[width] duration-500" style={{ width: `${((activeIndex + 1) / photos.length) * 100}%` }} />
               </div>
 
               <div className="mt-8" aria-live={isAutoplayEnabled ? "off" : "polite"}>
-                <p className="text-[10px] font-semibold tracking-[0.15em] text-[#d9b56f]">{activePhoto.label}</p>
+                <p className="text-[10px] font-semibold tracking-[0.15em] text-[#c49a52]">{activePhoto.label}</p>
                 <h3 className="mt-3 text-2xl leading-tight font-medium tracking-[-0.045em]">{activePhoto.title[language]}</h3>
                 <p className="mt-4 text-sm leading-7 text-white/65">{activePhoto.description[language]}</p>
               </div>
@@ -153,7 +153,7 @@ export default function ClinicGallery({ language }: { language: Language }) {
                 <div className="flex gap-2">
                   <button
                     type="button"
-                    className="grid size-10 place-items-center border border-white/25 text-white transition-colors hover:border-[#d9b56f] hover:bg-[#d9b56f] hover:text-[#172f28]"
+                    className="grid size-10 place-items-center border border-white/25 text-white transition-colors hover:border-[#c49a52] hover:bg-[#c49a52] hover:text-[#382e26]"
                     aria-label={isAutoplayEnabled
                       ? (language === "ko" ? "자동 재생 일시정지" : "Pause slideshow")
                       : (language === "ko" ? "자동 재생 시작" : "Resume slideshow")}
@@ -164,7 +164,7 @@ export default function ClinicGallery({ language }: { language: Language }) {
                   </button>
                   <button
                     type="button"
-                    className="grid size-10 place-items-center border border-white/25 text-white transition-colors hover:border-[#d9b56f] hover:bg-[#d9b56f] hover:text-[#172f28]"
+                    className="grid size-10 place-items-center border border-white/25 text-white transition-colors hover:border-[#c49a52] hover:bg-[#c49a52] hover:text-[#382e26]"
                     aria-label={language === "ko" ? "이전 사진" : "Previous photo"}
                     onClick={showPrevious}
                   >
@@ -172,7 +172,7 @@ export default function ClinicGallery({ language }: { language: Language }) {
                   </button>
                   <button
                     type="button"
-                    className="grid size-10 place-items-center bg-[#d9b56f] text-[#172f28] transition-colors hover:bg-[#e5c27f]"
+                    className="grid size-10 place-items-center bg-[#c49a52] text-[#382e26] transition-colors hover:bg-[#d5b16b]"
                     aria-label={language === "ko" ? "다음 사진" : "Next photo"}
                     onClick={showNext}
                   >
@@ -183,7 +183,7 @@ export default function ClinicGallery({ language }: { language: Language }) {
             </div>
           </div>
 
-          <div className="border-t border-white/10 bg-[#0e241d] px-4 py-4 min-[701px]:px-6 min-[701px]:py-5">
+          <div className="border-t border-white/10 bg-[#322820] px-4 py-4 min-[701px]:px-6 min-[701px]:py-5">
             <div className="mb-3 flex items-center justify-between">
               <span className="text-[9px] font-bold tracking-[0.16em] text-white/65">EXPLORE THE SPACE</span>
               <span className="text-[9px] tracking-[0.08em] text-white/40">{language === "ko" ? "공간 사진 선택" : "Choose a photo"}</span>
@@ -194,7 +194,7 @@ export default function ClinicGallery({ language }: { language: Language }) {
                   key={photo.src}
                   type="button"
                   className={`group/thumb w-[98px] shrink-0 overflow-hidden border text-left transition-colors min-[900px]:w-auto min-[900px]:shrink ${
-                    index === activeIndex ? "border-[#d9b56f] bg-white/10" : "border-white/10 bg-white/[0.03] hover:border-white/35"
+                    index === activeIndex ? "border-[#c49a52] bg-white/10" : "border-white/10 bg-white/[0.03] hover:border-white/35"
                   }`}
                   aria-label={language === "ko" ? `${index + 1}번 사진: ${photo.title.ko}` : `Photo ${index + 1}: ${photo.title.en}`}
                   aria-pressed={index === activeIndex}
@@ -202,7 +202,7 @@ export default function ClinicGallery({ language }: { language: Language }) {
                 >
                   <span className="relative block aspect-[1.55/1] overflow-hidden">
                     <Image src={photo.src} alt="" width={210} height={140} unoptimized className="size-full object-cover transition-transform duration-500 group-hover/thumb:scale-105" />
-                    <span className="absolute top-1.5 left-1.5 bg-[#0e0d12]/70 px-1.5 py-0.5 text-[8px] font-semibold tabular-nums text-white">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="absolute top-1.5 left-1.5 bg-[#302720]/70 px-1.5 py-0.5 text-[8px] font-semibold tabular-nums text-white">{String(index + 1).padStart(2, "0")}</span>
                   </span>
                   <span className="block truncate px-2 py-2 text-[9px] font-semibold text-white/75">{photo.title[language]}</span>
                 </button>
