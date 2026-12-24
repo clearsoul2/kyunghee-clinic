@@ -31,7 +31,7 @@ export default function SiteHeader() {
       }`}
     >
       <nav className={`${container} flex min-h-[72px] items-center justify-between gap-2 min-[701px]:min-h-[88px] min-[701px]:gap-4`} aria-label="주 메뉴">
-        <a className="shrink-0 no-underline" href="#home" aria-label="경희바른한의원 홈" onClick={() => setIsMenuOpen(false)}>
+        <a className="shrink-0 no-underline" href="#top" aria-label="경희바른한의원 홈" onClick={() => setIsMenuOpen(false)}>
           <Image src="/images/logo-horizontal.png" alt="경희바른한의원" width={300} height={75} priority unoptimized className="h-[32px] w-auto object-contain min-[400px]:h-[36px] min-[701px]:h-[60px]" />
         </a>
         <div className="flex items-center gap-1.5 text-[11px] font-bold min-[701px]:gap-2 min-[1050px]:gap-[26px] min-[1050px]:text-sm">

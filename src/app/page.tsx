@@ -15,9 +15,10 @@ const instagramUrl = "https://www.instagram.com/kyungheebareun_gocheok/";
 export default function Home() {
   return (
     <>
-      <SiteHeader />
+      <div id="top">
+        <SiteHeader />
 
-      <main id="home">
+        <main id="home">
         <section className="overflow-hidden bg-[#0e0d12] text-white">
           <div className={`${container} grid min-[701px]:min-h-[680px] min-[701px]:grid-cols-[1fr_0.88fr] min-[701px]:items-center min-[701px]:gap-16`}>
             <div className="pt-[58px] pb-8 min-[701px]:py-16">
@@ -41,7 +42,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="doctor" className="scroll-mt-[100px] bg-[#f7f6f0] py-[75px] min-[701px]:py-[110px]">
+        <section id="doctor" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#f7f6f0] py-[75px] min-[701px]:py-[110px]">
           <div className={container}>
             <div className="grid gap-12 min-[900px]:grid-cols-[0.72fr_1.28fr] min-[900px]:gap-[72px]">
               <div className="flex flex-col justify-between">
@@ -102,7 +103,7 @@ export default function Home() {
 
         <ClinicGallery />
 
-        <section id="visit" className="scroll-mt-[100px] bg-[#172f28] py-[70px] text-white min-[701px]:py-[105px]">
+        <section id="visit" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#172f28] py-[70px] text-white min-[701px]:py-[105px]">
           <div className={container}>
             <div className="mb-9 min-[701px]:mb-12">
               <div className={`${eyebrow} text-[#a9c5ad]`}>VISIT INFORMATION</div>
@@ -172,7 +173,8 @@ export default function Home() {
         </section>
 
         <ClinicNews />
-      </main>
+        </main>
+      </div>
       <footer className="relative overflow-hidden border-t border-[#d9b56f]/35 bg-[#132720] pt-12 pb-[104px] text-white min-[701px]:pt-16 min-[1280px]:pb-12">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#d9b56f]/80 to-transparent" aria-hidden="true" />
         <div className={container}>
@@ -226,7 +228,7 @@ export default function Home() {
           </div>
           <div className="mt-9 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4 text-[9px] tracking-[0.08em] text-white/40">
             <span>KYUNGHEE BAREUN CLINIC · GOCHEOK-DONG, SEOUL</span>
-            <a className="text-white/60 no-underline transition-colors hover:text-[#d9b56f]" href="#home">맨 위로 ↑</a>
+            <a className="text-white/60 no-underline transition-colors hover:text-[#d9b56f]" href="#top">맨 위로 ↑</a>
           </div>
         </div>
       </footer>

@@ -59,7 +59,7 @@ const instagramPosts = [
 
 export default function ClinicNews() {
   return (
-    <section id="news" className="scroll-mt-[100px] bg-[#f7f6f0] py-[76px] min-[701px]:py-[112px]">
+    <section id="news" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#f7f6f0] py-[76px] min-[701px]:py-[112px]">
       <div className="mx-auto w-[calc(100%-36px)] max-w-[520px] min-[701px]:w-[calc(100%-48px)] min-[701px]:max-w-[1120px]">
         <div className="mb-10 flex flex-col gap-5 min-[701px]:mb-14 min-[701px]:flex-row min-[701px]:items-end min-[701px]:justify-between">
           <div className="max-w-2xl">

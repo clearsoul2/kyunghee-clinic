@@ -78,7 +78,7 @@ export default function ClinicGallery() {
   }
 
   return (
-    <section id="clinic" className="scroll-mt-[100px] bg-[#f3f0e7] py-[76px] min-[701px]:py-[112px]">
+    <section id="clinic" className="scroll-mt-[72px] min-[701px]:scroll-mt-[88px] bg-[#f3f0e7] py-[76px] min-[701px]:py-[112px]">
       <div className={container}>
         <div className="mb-8 min-[701px]:mb-11 min-[701px]:flex min-[701px]:items-end min-[701px]:justify-between">
           <div className="max-w-xl">
