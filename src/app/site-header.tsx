@@ -71,15 +71,15 @@ export default function SiteHeader({
   return (
     <>
       <header
-        className={`sticky top-0 z-50 text-[#382e26] transition-colors duration-300 ${
+        className={`sticky top-0 z-50 text-white transition-colors duration-300 motion-reduce:transition-none ${
           isScrolled
-            ? "border-b border-[#e8dfd2] bg-white/95 shadow-[0_4px_20px_#382e2610] backdrop-blur"
-            : "border-b border-[#eee8df] bg-white"
+            ? "border-b border-white/10 bg-[#45382f]/95 shadow-[0_4px_20px_#00000026] backdrop-blur"
+            : "border-b border-transparent bg-[#302720]"
         }`}
       >
         <nav className={`${container} flex min-h-[72px] items-center justify-between gap-2 min-[701px]:min-h-[88px] min-[701px]:gap-4`} aria-label={language === "ko" ? "주 메뉴" : "Main menu"}>
           <a className="shrink-0 no-underline" href="#top" aria-label={language === "ko" ? "경희바른한의원 홈" : "Kyunghee Bareun Clinic home"} onClick={() => setIsMenuOpen(false)}>
-            <Image src="/images/clinic-logo.png" alt={language === "ko" ? "경희바른한의원" : "Kyunghee Bareun Korean Medicine Clinic"} width={1966} height={444} priority unoptimized className="h-[30px] w-auto object-contain min-[400px]:h-[34px] min-[701px]:h-[54px]" />
+            <Image src="/images/clinic-logo.png" alt={language === "ko" ? "경희바른한의원" : "Kyunghee Bareun Korean Medicine Clinic"} width={1966} height={444} priority unoptimized className="h-[30px] w-auto object-contain brightness-0 invert min-[400px]:h-[34px] min-[701px]:h-[54px]" />
           </a>
           <div className="flex items-center gap-1.5 text-[11px] font-bold min-[701px]:gap-2 min-[1050px]:gap-3 min-[1280px]:gap-[26px] min-[1050px]:text-sm">
             <div className="hidden items-center gap-[26px] min-[1050px]:flex">
@@ -92,10 +92,10 @@ export default function SiteHeader({
               <LanguageSelector language={language} onLanguageChange={onLanguageChange} />
             </div>
             <a className="whitespace-nowrap rounded-full bg-[#c49a52] px-2.5 py-[7px] text-[10px] text-[#382e26] no-underline transition-colors hover:bg-[#d5b16b] min-[701px]:px-4 min-[701px]:py-[10px] min-[701px]:text-[11px] min-[1050px]:text-sm" href={bookingUrl} {...external}>{language === "ko" ? "예약하기" : "Book a Visit"}</a>
-            <a className="hidden whitespace-nowrap rounded-full border border-[#bcae93] px-3 py-[8px] text-[#382e26] no-underline transition-colors hover:border-[#c49a52] min-[701px]:inline-flex min-[701px]:px-4 min-[701px]:py-[10px] min-[1050px]:text-sm" href="tel:0220660312">{language === "ko" ? "전화 문의" : "Call Us"}</a>
+            <a className="hidden whitespace-nowrap rounded-full border border-white/40 px-3 py-[8px] text-white no-underline transition-colors hover:border-[#c49a52] min-[701px]:inline-flex min-[701px]:px-4 min-[701px]:py-[10px] min-[1050px]:text-sm" href="tel:0220660312">{language === "ko" ? "전화 문의" : "Call Us"}</a>
             <button
               type="button"
-              className="grid size-9 shrink-0 place-items-center border border-[#bcae93] text-[#382e26] transition-colors hover:border-[#c49a52] hover:text-[#96703b] min-[1050px]:hidden"
+              className="grid size-9 shrink-0 place-items-center border border-white/40 text-white transition-colors hover:border-[#c49a52] hover:text-[#d5b16b] min-[1050px]:hidden"
               aria-label={isMenuOpen ? (language === "ko" ? "메뉴 닫기" : "Close menu") : (language === "ko" ? "메뉴 열기" : "Open menu")}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-site-menu"
