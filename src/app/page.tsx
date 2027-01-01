@@ -91,7 +91,8 @@ export default function Home() {
                     <li className="py-4">
                       <span className="block text-[11px] font-semibold text-[#96703b]">{isEnglish ? "Education" : "학력"}</span>
                       <span className="mt-1 block text-sm font-semibold">{isEnglish ? "College of Korean Medicine, Kyung Hee University" : "경희대학교 한의학과"}</span>
-                      <span className="mt-0.5 block text-xs text-[#786d61]">{isEnglish ? "Completed master's coursework (Pharmacology)" : "석사 수료 (약리학교실)"}</span>
+                      <span className="mt-0.5 block text-xs text-[#786d61]">{isEnglish ? "Master's degree in Korean Medicine (Pharmacology)" : "한의학 석사 (약리학교실)"}</span>
+                      <span className="mt-2 block text-xs leading-5 text-[#665b4f]">{isEnglish ? "Master's thesis: Effects of a Baeksuo and Heukpo mixture on osteoblast activity in ovariectomized mice (translated title)" : "석사 논문: 난소적출 생쥐에서 백수오와 흑포 혼합물의 조골세포 활성에 미치는 영향"}</span>
                     </li>
                     <li className="py-4">
                       <span className="block text-[11px] font-semibold text-[#96703b]">{isEnglish ? "Previous Experience" : "이전 경력"}</span>
@@ -112,9 +113,14 @@ export default function Home() {
                   <h3 className="mt-2 text-xl font-semibold tracking-[-0.04em]">{isEnglish ? "Advanced Training" : "전문 교육 및 학회 활동"}</h3>
                   <ul className="mt-4 space-y-3 text-sm leading-6 text-[#665b4f]">
                     <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Chuna Manual Medicine Society Advanced Workshop, M1 completed" : "척추신경추나의학회 정규워크숍 심화과정 M1 수료"}</li>
+                    <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Chuna Medicine Academy, 22nd Regular Workshop completed" : "추나의학 아카데미 제22기 정규워크숍 수료"}</li>
                     <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Team Doctor Program, Korean Society of Sports Medicine (Korean Medicine) completed" : "대한스포츠한의학회 팀닥터 프로그램 수료"}</li>
+                    <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Society of Sports Korean Medicine 2017 Team Doctor Practical Treatment Program completed" : "대한스포츠한의학회 2017 팀닥터 실전치료 프로그램 수료"}</li>
                     <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Korean Immunopharmacopuncture Society continuing education completed" : "대한면역약침학회 정기교육과정 수료"}</li>
                     <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Academy for Korean Medicine Pediatrics and Adolescents completed" : "한방소아청소년과 전문가 아카데미 수료"}</li>
+                    <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Korean Medicine Obesity Society training course completed" : "한방비만학회 연수강좌 전 교육과정 이수"}</li>
+                    <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Clinical Pharmacopuncture Society skinbooster MIZU Expert course completed" : "임상약침학회 스킨부스터 미주 전문가 과정 수료"}</li>
+                    <li className="flex gap-2"><span className="mt-2 size-1.5 shrink-0 rounded-full bg-[#c49a52]" aria-hidden="true" />{isEnglish ? "Korean Medical Imaging Association certification in musculoskeletal ultrasound" : "대한한의영상학회 근골격계 초음파 인증의"}</li>
                   </ul>
                   <div className="mt-7 border-t border-[#e8e4da] pt-5">
                     <span className="block text-[11px] font-semibold text-[#96703b]">{isEnglish ? "Professional Memberships" : "학회 회원"}</span>
