@@ -12,6 +12,10 @@ body {
   line-height: 1.7;
 }
 
+iframe#nl-badge-frame {
+  display: none !important;
+}
+
 a:focus-visible {
   outline: 3px solid #9f783f;
   outline-offset: 4px;
